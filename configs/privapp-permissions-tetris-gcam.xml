@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Privileged permissions for CMF Phone 1 (Tetris) GCam
+    Package: com.google.android.GoogleCameraEngR18F1 (LMC 8.4 R18F1 base, slimmed & tuned)
+-->
+<permissions>
+    <privapp-permissions package="com.google.android.GoogleCameraEngR18F1">
+        <permission name="android.permission.CAMERA" />
+        <permission name="android.permission.GET_PACKAGE_SIZE" />
+        <permission name="android.permission.INTERACT_ACROSS_USERS" />
+        <permission name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+        <permission name="android.permission.MODIFY_AUDIO_SETTINGS" />
+        <permission name="android.permission.PACKAGE_USAGE_STATS" />
+        <permission name="android.permission.READ_PHONE_STATE" />
+        <permission name="android.permission.START_ACTIVITIES_FROM_BACKGROUND" />
+        <permission name="android.permission.WRITE_MEDIA_STORAGE" />
+        <permission name="android.permission.WRITE_SECURE_SETTINGS" />
+    </privapp-permissions>
+</permissions>

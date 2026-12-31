@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+    <!-- Allow background HDR+ processing without aggressive Doze throttling -->
+    <allow-in-power-save package="com.google.android.GoogleCameraEngR18F1" />
+    <allow-in-data-usage-save package="com.google.android.GoogleCameraEngR18F1" />
+    <hidden-api-whitelisted-app package="com.google.android.GoogleCameraEngR18F1" />
+</config>

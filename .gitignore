@@ -1,0 +1,16 @@
+tools/*.jar
+tools/jadx/
+base/
+work/
+out/
+tests/
+*.apk
+*.apkm
+*.xapk
+*.jks
+*.keystore
+*.log
+*.png
+!assets/icon/**/*.png
+__pycache__/
+*.pyc
