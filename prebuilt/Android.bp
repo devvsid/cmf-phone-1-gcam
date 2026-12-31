@@ -1,0 +1,41 @@
+// CMF Phone 1 (Tetris / MT6878) — Prebuilt Privileged Mode (/product/priv-app/)
+// Included when TETRIS_GCAM_MODE := prebuilt via PRODUCT_SOONG_NAMESPACES.
+// Place SunCam.apk here (use ./tools/fetch_apk.sh --mode prebuilt).
+
+soong_namespace {}
+
+android_app_import {
+    name: "SunCam",
+    apk: "SunCam.apk",
+    presigned: true,
+    privileged: true,
+    product_specific: true,
+    dex_preopt: {
+        enabled: true,
+    },
+    overrides: [
+        "Aperture",
+        "Camera2",
+        "Snap",
+        "GCamGOPrebuilt",
+    ],
+    optional_uses_libs: [
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+    ],
+}
+
+android_app_import {
+    name: "SunCamCoexist",
+    apk: "SunCam.apk",
+    presigned: true,
+    privileged: true,
+    product_specific: true,
+    dex_preopt: {
+        enabled: true,
+    },
+    optional_uses_libs: [
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+    ],
+}
